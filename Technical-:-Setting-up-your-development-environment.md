@@ -30,7 +30,7 @@ Whichever service you choose, when you start your tunnel it will respond with a 
 ## Configuring your Aido server
 
 
-Now we just need to plug our Aido server to the newly created Slack application. We do this by adding the necessary tokens to the `aido.init` options object :
+Now we just need to plug our Aido server to the newly created Slack application. We do this by adding the necessary tokens to the `aido.init` options object. Remember to avoid having authentication secrets in your codebase if it is stored in public repositories !
 
 ```javascript
 aido.init({
