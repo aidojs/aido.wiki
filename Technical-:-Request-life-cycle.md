@@ -3,7 +3,7 @@ There are two types of interactions between the Slack servers and your aido appl
 * **Slash** : This happens when the user types `/somecommand` in their Slack client
 * **Action** : This happens when the user interacts with one of your application's views, be it by clicking on a button, or submitting a Dialog form.
 
-When one of these happens the Slack servers will send a request to your aido application, which will be interpreted by the aido library and execute the relevant code. The life-cycles of Slash and Action are slightly distinct. Please refer to the [Slash reference page]() for additional informations on Slash class properties and methods / hooks.
+When one of these happens the Slack servers will send a request to your aido application, which will be interpreted by the aido library and execute the relevant code. The life-cycles of Slash and Action are slightly distinct. Please refer to the [Slash reference page](https://github.com/aidojs/aido/wiki/API-%3A-The-Slash-class) for additional informations on Slash class properties and methods / hooks.
 
 ## Slash
 
@@ -48,4 +48,4 @@ When a user executes a Slash or Action, aido will create or retrieve the corresp
 
 * First try to find it in the memory cache
 * Then try to find it in the database
-* Finally create an empty state using the `initState` hook
+* If no session was found, then this is the first interaction between this user and this command : we create an empty state using the `initState` hook
