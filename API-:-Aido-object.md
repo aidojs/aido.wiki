@@ -20,13 +20,13 @@ module.exports = {
 
 ***
 
-**Slash** (_Class_) : The Slash class that you will extend to create your Slash commands.
+**Slash** (_Class_) : The Slash class that you will extend to create your Slash commands. Please visit [the Slash page](https://github.com/aidojs/aido/wiki/API-%3A-The-Slash-class) for complete reference.
 
 ***
 
 **init** (_function_) : The function used to initialize your aido server. It takes the following arguments :
 
-* **options** (_object_) : The configuration options of your aido server. Please refer to [the init page](https://github.com/aidojs/aido/wiki/Init-configuration-options) for complete reference of the options.
+* **options** (_object_) : The configuration options of your aido server. Please refer to [the init page](https://github.com/aidojs/aido/wiki/API-%3A-Init-configuration-options) for complete reference of the options.
 
 ***
 
