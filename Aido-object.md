@@ -26,7 +26,7 @@ module.exports = {
 
 **init** (_function_) : The function used to initialize your aido server. It takes the following arguments :
 
-* **options** (_object_) : The configuration options of your aido server. Please refer to [the init page]() for complete reference of the options.
+* **options** (_object_) : The configuration options of your aido server. Please refer to [the init page](https://github.com/aidojs/aido/wiki/Init-configuration-options) for complete reference of the options.
 
 ***
 
