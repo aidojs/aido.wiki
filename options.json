@@ -12,8 +12,12 @@
       "API-:-Init-configuration-options.md",
       "API-:-The-Slash-class.md",
       "API-:-Views.md",
+      "API-:-Plugins.md",
+      "API-:-Emitters.md",
       "Technical-:-Setting-up-your-development-environment.md",
       "Technical-:-Request-life-cycle.md",
+      "Technical-:-Database.md",
+      "Technical-:-OAuth-authentification.md",
       "Technical-:-Multi-party-conversations.md"
     ]
   },

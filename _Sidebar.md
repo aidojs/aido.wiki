@@ -4,10 +4,13 @@
     * [Init configuration options](./API-%3A-Init-configuration-options)
     * [The Slash class](./API-%3A-The-Slash-class)
     * [Views](./API-%3A-Views)
+    * [Plugins](./API-%3A-Plugins)
     * [Emitters](./API-%3A-Emitters)
   * Technical
     * [Setting up your development environment](./Technical-%3A-Setting-up-your-development-environment)
     * [Request life cycle](./Technical-%3A-Request-life-cycle)
+    * [Database](./Technical-%3A-Database)
+    * [OAuth authentification](./Technical-%3A-OAuth-authentification)
     * [Multi party conversations](./Technical-%3A-Multi-party-conversations)
 
 
