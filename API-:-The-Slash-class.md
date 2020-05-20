@@ -10,7 +10,8 @@ You should have the following code in your project :
 const { Slash } = require('aido')
 
 class Todo extends Slash {
-  // ...
+  init() { ... }
+  initState() { ... }
 }
 
 class Number extends Slash {
@@ -26,7 +27,7 @@ aido.init({
 ```
 ## Hooks
 
-Hooks are methods which will be executed by Aido in a certain sequence [during a request's lifecycle](https://github.com/aidojs/aido/wiki/Technical-:-Request-life-cycle). They are a way for you to inject operations at various stages of the life-cycle. As indicated, some hooks will only execute if the request is a Slash or an Action.
+Hooks are methods which will be executed by Aido in a certain sequence [during a request's lifecycle](https://github.com/aidojs/aido/wiki/Technical-:-Request-life-cycle). You can overload them to inject operations at various stages of the life-cycle. As indicated, some hooks will only execute if the request is a Slash or an Action.
 
 **init** (_function_) : **All requests**
 
