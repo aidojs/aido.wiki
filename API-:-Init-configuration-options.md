@@ -17,7 +17,7 @@ The `options` object is available from the Slash class as `this.options`. You ca
 
 ### Oauth & tokens
 
-See the [OAuth authentification page]() for reference on single-tenant and multi-tenant setups, and the associated tokens.
+See the [OAuth authentification page](https://github.com/aidojs/aido/wiki/Technical-:-OAuth-authentification) for reference on single-tenant and multi-tenant setups, and the associated tokens.
 
 **appToken** (_String_) : The token used by your aido server to send messages to Slack. Found in the **OAuth & Permissions** page of your Slack application, in this format : `xoxb-xxxxxxxxxx-xxxxxxxxxxx`. (On applications still using legacy scopes, you should use the "Oauth Access token" in the `xoxp-...` format here, and if needed provide the `xoxb-...` as a `botToken` (see below).
 
