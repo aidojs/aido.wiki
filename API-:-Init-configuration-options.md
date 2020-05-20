@@ -71,6 +71,6 @@ aido.init({
 
 **viewsTemplateExtension** (_String_) : The extension of the view templates in your `viewsFolder`. **Defaults to `pug`**.
 
-**getSlackProfile** (_Boolean_) : If this option is true, then for each interaction with a user their complete Slack profil will be requested and exposed in the Slash class as `this.user.slackProfile`. Bear in mind that the API endpoint used (`users.info`) is rate-limited so if you expect a lot of requests you should avoid using this option and rather rely on your own database for storing the needed informations. **Defaults to false**.
+**getSlackProfile** (_Boolean_) : If this option is true, then for each interaction with a user their complete Slack profile will be requested and exposed in the Slash class as `this.user.slackProfile`. Bear in mind that the API endpoint used (`users.info`) is rate-limited so if you expect a lot of requests you should avoid using this option and rather rely on your own database for storing the needed informations. **Defaults to false**.
 
 
