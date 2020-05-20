@@ -29,7 +29,7 @@ See the [OAuth authentification page](https://github.com/aidojs/aido/wiki/Techni
 
 **clientSecret** (_String_) : This string is used for OAuth authorization, in conjunction with `clientId`. It is also found in the **Basic information** page of your Slack application.
 
-**botToken** (_String_) : If your Slack application still uses legacy scopes, this token is needed to send conversations as a bot. It is found in the **OAuth & Permissions** page of your Slack application. This authentication method is discouraged as it might be deprecated by Slack in the future - we recommend **Updating to Granular Scopes** for your Slack application.
+**botToken** (_String_) : If your Slack application still uses [legacy scopes](https://github.com/aidojs/aido/wiki/Technical-:-OAuth-authentification#single-tenant-application-with-legacy-scopes), this token is needed to send [multi-party conversations](https://github.com/aidojs/aido/wiki/Technical-:-Multi-party-conversations) as a bot. It is found in the **OAuth & Permissions** page of your Slack application. This authentication method is discouraged as it might be deprecated by Slack in the future - we recommend **Updating to Granular Scopes** for your Slack application.
 
 ***
 
@@ -71,6 +71,6 @@ aido.init({
 
 **viewsTemplateExtension** (_String_) : The extension of the view templates in your `viewsFolder`. **Defaults to `pug`**.
 
-**getSlackProfile** (_Boolean_) : If this option is true, then for each interaction with a user their complete Slack profile will be requested and exposed in the Slash class as `this.user.slackProfile`. Bear in mind that the API endpoint used (`users.info`) is rate-limited so if you expect a lot of requests you should avoid using this option and rather rely on your own database for storing the needed informations. **Defaults to false**.
+**getSlackProfile** (_Boolean_) : If this option is true, then for each interaction with a user their complete Slack profile will be requested and exposed in the Slash class as `this.user.slackProfile`. Bear in mind that the API endpoint used (`users.info`) is rate-limited ! If you expect a lot of requests we recommend storing the necessary information in your own database rather than the user's Slack profile. **Defaults to false**.
 
 
