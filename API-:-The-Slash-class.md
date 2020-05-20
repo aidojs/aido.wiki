@@ -73,7 +73,7 @@ For example, to call the [team.info API endpoint](https://api.slack.com/methods/
 
 ***
 
-**database** (_Object_) : The database object of your aido application. Please refer to the [database]() page for further informations.
+**database** (_Object_) : The database object of your aido application. Please refer to the [database](https://github.com/aidojs/aido/wiki/Technical-:-Database) page for further informations.
 
 ***
 
