@@ -57,8 +57,6 @@ aido.helpers['some-plugin'].someMethod(someValue)
 * **name** (_String_) : The name of your Slash
 * **slash** (_Slash_) : Your extended Slash class
 
-***
-
 **registerView** (_function_) : You can also register views manually, for example if you want to provide them as a string instead of having them in a separate `.pug` file. It takes the following arguments :
 
 * **name** (_String_) : The name of your view
@@ -66,11 +64,9 @@ aido.helpers['some-plugin'].someMethod(someValue)
 
 ***
 
-**emitSlash** (_function_) : This helper allows you to trigger a Slash command for a user, emulating this particular user typing `/somecommand` in their Slack client. Please refer to [the emitters page]() for complete reference.
+**emitSlash** (_function_) : This helper allows you to trigger a Slash command for a user, emulating this particular user typing `/somecommand` in their Slack client. Please refer to [the emitters page](https://github.com/aidojs/aido/wiki/API-:-Emitters) for complete reference.
 
-***
-
-**emitSlash** (_function_) : This helper allows you to trigger an action for a user, emulating this particular user clicking on a button or submitting a Dialog form on a particular view. Please refer to [the emitters page]() for complete reference.
+**emitSlash** (_function_) : This helper allows you to trigger an action for a user, emulating this particular user clicking on a button or submitting a Dialog form on a particular view. Please refer to [the emitters page](https://github.com/aidojs/aido/wiki/API-:-Emitters) for complete reference.
 
 ***
 
