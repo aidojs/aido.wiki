@@ -11,8 +11,10 @@
       "API-:-Aido-object.md",
       "API-:-Init-configuration-options.md",
       "API-:-The-Slash-class.md",
+      "API-:-Views.md",
+      "Technical-:-Setting-up-your-development-environment.md",
       "Technical-:-Request-life-cycle.md",
-      "Technical-:-Setting-up-your-development-environment.md"
+      "Technical-:-Multi-party-conversations.md"
     ]
   },
   "separator": ":-",
