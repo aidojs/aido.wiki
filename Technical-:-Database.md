@@ -13,7 +13,7 @@ The database object is exposed :
 It contains the following :
 
 * **knex** (_Object_) : The knex instance, connected to your database
-* **Model** (_Class_) : The Objection Model class, bound to the knex instance
+* **Model** (_Class_) : The Objection Model class
 * **createTable** (_function_) : A convenience function to create a table in the database if it doesn't already exist. It takes 2 arguments :
   * **tableName** (_String_) : The name of the table
   * **callback** (_function_) : A [knex-style schemaBuilder callback](http://knexjs.org/#Schema)
@@ -29,14 +29,12 @@ In this case we recommend the following methodology :
 ```javascript
 // Create an Objection Model
 // (https://vincit.github.io/objection.js/guide/models.html#examples)
-const { Model } = require('objection')
-
-class Test extends Model {
+class Test extends database.Model {
   // ...
 }
 
 // Create the table in the database using the createTable helper
-await createTable('test', (table) => {
+await database.createTable('test', (table) => {
   // http://knexjs.org/#Schema
   table.increments('id').primary()
 })
