@@ -13,8 +13,8 @@ module.exports = {
   emitSlash,
   emitAction,
 
-  koaApp: app,
-  koaRouter: router,
+  koaApp,
+  koaRouter,
 }
 ```
 
