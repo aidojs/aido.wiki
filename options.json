@@ -7,7 +7,12 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "API-:-Aido-object.md",
+      "API-:-Init-configuration-options.md",
+      "API-:-The-Slash-class.md",
+      "Technical-:-Request-life-cycle.md",
+      "Technical-:-Setting-up-your-development-environment.md"
     ]
   },
   "separator": ":-",
