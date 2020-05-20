@@ -66,9 +66,9 @@ For example, to call the [team.info API endpoint](https://api.slack.com/methods/
 
 ***
 
-**isMultiConversation** (_Boolean_) : `true` if the Slash is rendering in a [multi-party conversation]().
+**isMultiConversation** (_Boolean_) : `true` if the Slash is rendering in a [multi-party conversation](https://github.com/aidojs/aido/wiki/Technical-:-Multi-party-conversations).
 
-**isOriginator** (_Boolean_) : In a [multi-party conversation](), will be `true` if the **action** has been done by the originator of the conversation.
+**isOriginator** (_Boolean_) : In a [multi-party conversation](https://github.com/aidojs/aido/wiki/Technical-:-Multi-party-conversations), will be `true` if the **action** has been done by the originator of the conversation.
 
 ***
 
@@ -99,4 +99,4 @@ For example, to call the [team.info API endpoint](https://api.slack.com/methods/
 
 **private** (_Boolean_) : If `true`, then the response will be sent to the user either as an ephemeral message, or as a private message. If `false`, then it will be sent as a public message on the channel where the interaction originated. **Defaults to true**.
 
-**noView** (_Boolean_) : If `true`, then no response will be sent to the user. You may still execute database operations, or [even trigger other slashes now or in the future](). **Defaults to false**.
+**noView** (_Boolean_) : If `true`, then no response will be sent to the user. You may still execute database operations, or [even trigger other slashes now or in the future](https://github.com/aidojs/aido/wiki/API-:-Emitters). **Defaults to false**.
